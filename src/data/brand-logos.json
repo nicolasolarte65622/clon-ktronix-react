@@ -1,0 +1,104 @@
+{
+  "Samsung": {
+    "file": "samsung.svg",
+    "title": "Samsung Logo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_old_logo_before_year_2015.svg"
+  },
+  "Apple": {
+    "file": "apple.svg",
+    "title": "Apple logo black.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg"
+  },
+  "Xiaomi": {
+    "file": "xiaomi.svg",
+    "title": "Xiaomi logo (2021-).svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_logo_(2021-).svg"
+  },
+  "Motorola": {
+    "file": "motorola.svg",
+    "title": "Motorola new logo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Motorola_new_logo.svg"
+  },
+  "Honor": {
+    "file": "honor.svg",
+    "title": "Honor Logo (2020).svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Honor_Logo_(2020).svg"
+  },
+  "Lenovo": {
+    "file": "lenovo.svg",
+    "title": "Lenovo logo 2015.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenovo_logo_2015.svg"
+  },
+  "ASUS": {
+    "file": "asus.svg",
+    "title": "ASUS Logo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:ASUS_Logo.svg"
+  },
+  "Acer": {
+    "file": "acer.svg",
+    "title": "Acer 2011.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Acer_2011.svg"
+  },
+  "HP": {
+    "file": "hp.svg",
+    "title": "HP logo 2012.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:HP_logo_2012.svg"
+  },
+  "LG": {
+    "file": "lg.svg",
+    "title": "LG logo (2014).svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:LG_logo_(2014).svg"
+  },
+  "Sony": {
+    "file": "sony.svg",
+    "title": "Sony logo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_logo.svg"
+  },
+  "JBL": {
+    "file": "jbl.svg",
+    "title": "JBL logo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:JBL_logo.svg"
+  },
+  "Microsoft": {
+    "file": "microsoft.svg",
+    "title": "Microsoft logo (2012).svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg"
+  },
+  "Nintendo": {
+    "file": "nintendo.svg",
+    "title": "Nintendo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo.svg"
+  },
+  "Amazon": {
+    "file": "amazon.svg",
+    "title": "Amazon logo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazon_logo.svg"
+  },
+  "GoPro": {
+    "file": "gopro.svg",
+    "title": "GoPro logo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:GoPro_logo.svg"
+  },
+  "Anker": {
+    "file": "anker.svg",
+    "title": "Anker logo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Anker_logo.svg"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "_ayuda": "Clave = modelo (como aparece en src/data/product-images.json). Valor = nombre exacto del archivo en commons.wikimedia.org, sin 'File:'. Ejemplo:",
+  "_ejemplo-samsung-galaxy-a55-5g": "Nombre del archivo.jpg"
+}

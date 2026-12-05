@@ -1,0 +1,45 @@
+/* Variables de diseño (identidad del informe: verde #0F9D58 / #0B7A43).
+   Para cambiar la paleta de toda la tienda basta con editar este archivo. */
+:root {
+  --color-primary: #0f9d58;
+  --color-primary-dark: #0b7a43;
+  --color-primary-soft: #e7f5ee;
+  --color-primary-softer: #f2faf6;
+  --color-dark: #111111;
+  --color-text: #1d1d1f;
+  --color-muted: #6b6b70;
+  --color-border: #e6e6ea;
+  --color-bg: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-placeholder: #f1f2f4;
+  --color-star: #f5b301;
+  --color-danger: #d93025;
+  --color-warning: #b26a00;
+
+  --font: 'Inter', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  --fs-caption: 0.75rem;
+  --fs-small: 0.8125rem;
+  --fs-body: 0.9375rem;
+  --fs-h3: 1rem;
+  --fs-h2: 1.25rem;
+  --fs-h1: 1.625rem;
+
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --shadow: 0 1px 3px rgba(17, 17, 17, 0.06);
+  --shadow-lg: 0 12px 32px rgba(17, 17, 17, 0.16);
+
+  --touch: 48px; /* RU-03: zonas táctiles de mínimo 48×48 px */
+  --container: 1440px;
+  --gutter: 16px; /* 4 columnas en móvil */
+  --header-z: 50;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 40px; /* márgenes de 40 px, grilla de 12 columnas */
+    --fs-h1: 2rem;
+    --fs-h2: 1.375rem;
+  }
+}

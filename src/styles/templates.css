@@ -1,0 +1,37 @@
+/* ---------- CatalogLayout: sidebar 280 px + grilla 4/2 columnas ---------- */
+.catalog__title { display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.catalog__grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.catalog__content { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+@media (min-width: 1024px) {
+  .catalog__grid { grid-template-columns: 280px 1fr; }
+  .filters { position: sticky; top: 150px; max-height: calc(100vh - 170px); overflow-y: auto; }
+}
+
+.pgrid { display: grid; gap: 12px; }
+.pgrid--grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pgrid--list { grid-template-columns: 1fr; }
+@media (min-width: 768px) { .pgrid--grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
+@media (min-width: 1200px) { .pgrid--grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .pgrid--wide { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+
+/* ---------- ProductLayout ---------- */
+.product-main { display: grid; grid-template-columns: 1fr; gap: 24px; padding: 16px; }
+.product-main__info { min-width: 0; }
+.sticky-buy { position: fixed; left: 0; right: 0; bottom: 0; z-index: 65; background: #fff; border-top: 1px solid var(--color-border); box-shadow: 0 -4px 16px rgba(0,0,0,.08); display: flex; align-items: center; gap: 12px; padding: 10px 16px; }
+.sticky-buy .btn { flex: 1; }
+.sticky-buy__price small { display: block; font-size: var(--fs-caption); color: var(--color-muted); }
+.sticky-buy__price strong { font-size: 1.125rem; font-weight: 800; }
+.product-page ~ .assistant-fab, .product-page { padding-bottom: 72px; }
+@media (min-width: 1024px) {
+  .product-main { grid-template-columns: 1.05fr 1fr; gap: 40px; padding: 24px; }
+  .sticky-buy { display: none; }
+  .product-page { padding-bottom: 0; }
+}
+
+/* ---------- CheckoutLayout: summary fijo de 400 px ---------- */
+.checkout__title { display: flex; align-items: baseline; gap: 12px; margin: 16px 0; flex-wrap: wrap; }
+.checkout__grid { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+.checkout__main { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+@media (min-width: 1024px) {
+  .checkout__grid { grid-template-columns: 1fr 400px; gap: 24px; }
+  .checkout__aside { position: sticky; top: 150px; }
+}
