@@ -9,7 +9,7 @@ favoritos, comparador y pedidos se guardan en el navegador (localStorage).
 ## Descargar el proyecto
 
 - **Sin git:** en GitHub, botón verde **Code → Download ZIP**, y descomprime la carpeta.
-- **Con git:** `git clone REPO_URL`
+- **Con git:** `git clone https://github.com/nicolasolarte65622/clon-ktronix-react.git`
 
 Las fotos y los logos ya vienen incluidos: no hace falta correr `npm run fotos` ni `npm run logos`.
 
